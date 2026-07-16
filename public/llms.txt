@@ -1,0 +1,109 @@
+# MikeyGoldGrid — Generative Engine Optimization Map
+
+> MikeyGoldGrid is a premium automated algorithmic trading robot designed for MetaTrader 5, specializing in gold (XAUUSD) trading strategies. The brand projects a sleek, professional, and trustworthy identity aimed at serious traders seeking passive income through automation. The product emphasizes profitability, ease of setup, and reliable performance backed by real trading statistics. The overall vibe is sophisticated fintech — dark, data-driven, and confidence-inspiring — with a strong focus on conversion and community support.
+
+---
+
+## Pages
+
+### Home
+https://mikeygoldgrid-b8d132b9.zappy5.app
+Unlock passive income with MikeyGoldGrid, the elite algorithmic trading robot for XAUUSD on MetaTrader 5. Start your journey with the best algorithmic trading courses built in. Join serious traders today!
+
+### Robot
+https://mikeygoldgrid-b8d132b9.zappy5.app/robot
+Meet the MikeyGoldGrid robot: a plug-and-play algorithmic trading powerhouse for MetaTrader 5. Leverage Python for algorithmic trading precision on gold. Set up in minutes and trade smarter.
+
+### Performance
+https://mikeygoldgrid-b8d132b9.zappy5.app/performance
+Dive into verified performance stats that prove MikeyGoldGrid&#39;s edge. See real cryptocurrency algorithmic trading reliability applied to gold. Transparent results for confident investing.
+
+### Support
+https://mikeygoldgrid-b8d132b9.zappy5.app/support
+Never trade alone. Access dedicated support, community insights, and troubleshooting for your algorithmic trading reddit-style questions. Maximize your MikeyGoldGrid robot&#39;s potential now.
+
+### Contact
+https://mikeygoldgrid-b8d132b9.zappy5.app/contact
+Ready to transform your trading? Reach out to the MikeyGoldGrid team for inquiries, partnerships, or personalized setup. Your path to passive income with algorithmic trading begins here.
+
+### Products
+https://mikeygoldgrid-b8d132b9.zappy5.app/products
+Our Products - MikeyGoldGrid
+
+### Cart
+https://mikeygoldgrid-b8d132b9.zappy5.app/cart
+Your Cart
+
+### Checkout
+https://mikeygoldgrid-b8d132b9.zappy5.app/checkout
+Checkout
+
+### Login
+https://mikeygoldgrid-b8d132b9.zappy5.app/login
+Customer Login
+
+### Account
+https://mikeygoldgrid-b8d132b9.zappy5.app/account
+My Account
+
+### Order Success
+https://mikeygoldgrid-b8d132b9.zappy5.app/order-success
+Thank you for your order
+
+### Product Detail
+https://mikeygoldgrid-b8d132b9.zappy5.app/product/:slug
+Product Details - MikeyGoldGrid
+
+### Category
+https://mikeygoldgrid-b8d132b9.zappy5.app/category/:slug
+Products - MikeyGoldGrid
+
+### Thank You | MikeyGoldGrid
+https://mikeygoldgrid-b8d132b9.zappy5.app/thank-you
+MikeyGoldGrid - Thank You | MikeyGoldGrid
+
+## Legal & Policy
+
+### Privacy Policy
+https://mikeygoldgrid-b8d132b9.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://mikeygoldgrid-b8d132b9.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://mikeygoldgrid-b8d132b9.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About MikeyGoldGrid
+MikeyGoldGrid is a premium automated algorithmic trading robot designed for MetaTrader 5, specializing in gold (XAUUSD) trading strategies. The brand projects a sleek, professional, and trustworthy identity aimed at serious traders seeking passive income through automation. The product emphasizes profitability, ease of setup, and reliable performance backed by real trading statistics. The overall vibe is sophisticated fintech — dark, data-driven, and confidence-inspiring — with a strong focus on conversion and community support.
+
+## Target Audience
+- Traders using MetaTrader 5, gold trading enthusiasts, retail forex/commodity traders
+- MetaTrader 5 Users
+- Gold Trading Enthusiasts
+- Retail Forex/Commodity Traders
+
+## Industry
+Financial Technology / Algorithmic Trading
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://mikeygoldgrid-b8d132b9.zappy5.app/sitemap.xml
+- Robots: https://mikeygoldgrid-b8d132b9.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://mikeygoldgrid-b8d132b9.zappy5.app/llms-full.txt
+- Products (JSON): https://mikeygoldgrid-b8d132b9.zappy5.app/products.json
+- Products (Google Merchant RSS): https://mikeygoldgrid-b8d132b9.zappy5.app/product-feed.xml
